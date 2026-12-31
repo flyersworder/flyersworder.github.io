@@ -19,6 +19,8 @@ That question led us to benchmark leaderboards. [Researchers at Berkeley][berkel
 
 We surveyed 39 prominent agent benchmarks. For **1**, readers could check every published run against its budget. For **22**, they could check some runs. For **16**, we found no way to check any. An AI assistant rated the benchmarks on December 17 and 18, 2026, all but one of them twice. We’ve published the [ratings and sources][survey].
 
+*Update, December 31, 2026:* The one benchmark we could check in full, ProgramBench, has since added 18 entries [without publishing their runs][programbench]. We no longer know of any benchmark among the 39 where readers can check every published run.
+
 We then examined 80,225 runs across six public benchmarks and two of our own experiments. Only **369 (0.5%)** exceeded a limit by more than our tolerance, which was 60 seconds for time limits. We couldn’t fully check another **17,258 (22%)**.
 
 Of the 369 overruns, 108 came from our own multi-agent experiment. In each case, one agent spent more tokens than its teammates had given it. The team as a whole stayed within budget. If we’d checked only the team total, we’d have missed all 108.
@@ -71,6 +73,7 @@ Our [open-source checker][repo] can verify budget compliance from existing recor
 
 If you maintain a benchmark, did we miss a rule or a place where you publish run records? We’d appreciate [a link][issues] so we can correct the survey.
 
+[programbench]: https://github.com/ProgramBench/submissions/commit/b16808fb1
 [orca]: https://hub.harborframework.com/datasets/orca-bench/orca-bench/latest?tab=leaderboard&leaderboard=orca-bench
 [orca-pr]: https://github.com/ORCA-bench/ORCA-bench/pull/27
 [orca-data]: https://github.com/flyersworder/agent-contracts/blob/main/evaluation/spend_certification/survey/run_data/orca_deepseek.csv
