@@ -17,7 +17,7 @@ We started asking this question while building [Agent Contracts][repo]. A contra
 
 That question led us to benchmark leaderboards. [Researchers at Berkeley][berkeley] have shown how to get high scores without solving the tasks. We wanted to know what readers could verify even when everyone followed the rules.
 
-We surveyed 39 prominent agent benchmarks. For **2**, readers could check every published run against its budget. For **21**, they could check some runs. For **16**, we found no way to check any. An AI assistant rated the benchmarks on December 17 and 18, 2026, all but one of them twice. We’ve published the [ratings and sources][survey].
+We surveyed 39 prominent agent benchmarks. For **1**, readers could check every published run against its budget. For **22**, they could check some runs. For **16**, we found no way to check any. An AI assistant rated the benchmarks on December 17 and 18, 2026, all but one of them twice. We’ve published the [ratings and sources][survey].
 
 We then examined 80,225 runs across six public benchmarks and two of our own experiments. Only **336 (0.4%)** exceeded a limit by more than our tolerance, which was 60 seconds for time limits. We couldn’t fully check another **18,258 (23%)**.
 
