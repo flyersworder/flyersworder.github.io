@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 446" width="800" height="446" role="img" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>L1-L2 Bench 2.0: scores and timeouts</title><desc>GPT-6.1 Sol with Computer, by DevRev: score 92.4%, 1 of 210 runs timed out; Claude Opus 5.5 with Computer, by DevRev: score 81.9%, 0 of 210 runs timed out; GPT-6.1 Sol with Codex: score 65.7%, 17 of 210 runs timed out; Claude Opus 5.5 with Claude Code: score 31.9%, 37 of 210 runs timed out; GLM 5.3 with Claude Code: score 23.8%, 129 of 210 runs timed out; DeepSeek V4.1-Flash with DeepSeek Harness: score 20.5%, 103 of 210 runs timed out.</desc>
+<rect width="800" height="446" fill="#ffffff"/>
+<text x="20" y="36" font-size="20" fill="#191919" font-weight="600">The score hides how often time ran out</text>
+<text x="20" y="60" font-size="14" fill="#666666" font-weight="400">L1-L2 Bench 2.0, six entries in leaderboard order, 210 runs each</text>
+<text x="210" y="98" font-size="14" fill="#191919" font-weight="600">On the leaderboard</text>
+<text x="210" y="117" font-size="13" fill="#666666" font-weight="400">Score</text>
+<text x="520" y="98" font-size="14" fill="#191919" font-weight="600">Only in the run records</text>
+<text x="520" y="117" font-size="13" fill="#666666" font-weight="400">Runs that timed out, of 210</text>
+<line x1="209.5" x2="209.5" y1="132" y2="432" stroke="#dddddd"/>
+<line x1="519.5" x2="519.5" y1="132" y2="432" stroke="#dddddd"/>
+<text x="20" y="154.0" font-size="14" fill="#191919" font-weight="400">GPT-6.1 Sol</text>
+<text x="20" y="171.0" font-size="12.5" fill="#666666" font-weight="400">Computer, by DevRev</text>
+<path fill="#257de0" d="M210 147.0h190.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-190.0z"/>
+<text x="412.0" y="162.0" font-size="14" fill="#191919" font-weight="400">92.4%</text>
+<path fill="#f47230" d="M520 147.0h0.0a1.0 1.0 0 0 1 1.0 1.0v18.0a1.0 1.0 0 0 1 -1.0 1.0h-0.0z"/>
+<text x="529.0" y="162.0" font-size="14" fill="#191919" font-weight="400">1</text>
+<text x="20" y="204.0" font-size="14" fill="#191919" font-weight="400">Claude Opus 5.5</text>
+<text x="20" y="221.0" font-size="12.5" fill="#666666" font-weight="400">Computer, by DevRev</text>
+<path fill="#257de0" d="M210 197.0h168.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-168.0z"/>
+<text x="390.0" y="212.0" font-size="14" fill="#191919" font-weight="400">81.9%</text>
+
+<text x="528.0" y="212.0" font-size="14" fill="#191919" font-weight="400">0</text>
+<text x="20" y="254.0" font-size="14" fill="#191919" font-weight="400">GPT-6.1 Sol</text>
+<text x="20" y="271.0" font-size="12.5" fill="#666666" font-weight="400">Codex</text>
+<path fill="#257de0" d="M210 247.0h134.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-134.0z"/>
+<text x="356.0" y="262.0" font-size="14" fill="#191919" font-weight="400">65.7%</text>
+<path fill="#f47230" d="M520 247.0h13.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-13.0z"/>
+<text x="545.0" y="262.0" font-size="14" fill="#191919" font-weight="400">17</text>
+<text x="20" y="304.0" font-size="14" fill="#191919" font-weight="400">Claude Opus 5.5</text>
+<text x="20" y="321.0" font-size="12.5" fill="#666666" font-weight="400">Claude Code</text>
+<path fill="#257de0" d="M210 297.0h63.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-63.0z"/>
+<text x="285.0" y="312.0" font-size="14" fill="#191919" font-weight="400">31.9%</text>
+<path fill="#f47230" d="M520 297.0h33.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-33.0z"/>
+<text x="565.0" y="312.0" font-size="14" fill="#191919" font-weight="400">37</text>
+<text x="20" y="354.0" font-size="14" fill="#191919" font-weight="400">GLM 5.3</text>
+<text x="20" y="371.0" font-size="12.5" fill="#666666" font-weight="400">Claude Code</text>
+<path fill="#257de0" d="M210 347.0h46.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-46.0z"/>
+<text x="268.0" y="362.0" font-size="14" fill="#191919" font-weight="400">23.8%</text>
+<path fill="#f47230" d="M520 347.0h125.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-125.0z"/>
+<text x="657.0" y="362.0" font-size="14" fill="#191919" font-weight="400">129</text>
+<text x="20" y="404.0" font-size="14" fill="#191919" font-weight="400">DeepSeek V4.1-Flash</text>
+<text x="20" y="421.0" font-size="12.5" fill="#666666" font-weight="400">DeepSeek Harness</text>
+<path fill="#257de0" d="M210 397.0h39.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-39.0z"/>
+<text x="261.1" y="412.0" font-size="14" fill="#191919" font-weight="400">20.5%</text>
+<path fill="#f47230" d="M520 397.0h99.0a4.0 4.0 0 0 1 4.0 4.0v12.0a4.0 4.0 0 0 1 -4.0 4.0h-99.0z"/>
+<text x="631.0" y="412.0" font-size="14" fill="#191919" font-weight="400">103</text>
+</svg>

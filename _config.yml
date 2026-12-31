@@ -1,0 +1,13 @@
+title: Qing Ye
+description: Notes on AI agents, benchmarks and budgets
+url: https://flyersworder.github.io
+author: Qing Ye
+lang: en
+permalink: /:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
