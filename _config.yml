@@ -12,3 +12,5 @@ plugins:
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
+  - scope: { path: googled877a6edb3318c54.html }
+    values: { sitemap: false }
